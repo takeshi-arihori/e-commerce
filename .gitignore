@@ -1,0 +1,5 @@
+.env
+infra/docker/db/.env
+.DS_Store
+frontend/node_modules
+frontend/.next
