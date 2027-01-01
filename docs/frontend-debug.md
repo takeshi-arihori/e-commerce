@@ -1,6 +1,6 @@
 # フロントのデバッグ方法（Chrome）
 
-Next.js（`http://localhost:3000`）を Chrome で確認する手順です。Laravel の Xdebug とは別です。
+Next.js（`http://localhost:3003`）を Chrome で確認する手順です。Laravel の Xdebug とは別です。
 
 ## 事前準備
 
@@ -13,8 +13,8 @@ Next.js（`http://localhost:3000`）を Chrome で確認する手順です。Lar
 1. Chrome でページを開く
 
 ```text
-http://localhost:3000
-http://localhost:3000/health
+http://localhost:3003
+http://localhost:3003/health
 ```
 
 2. DevTools を開く  
@@ -44,7 +44,7 @@ Console を開いたままページを再読み込みします。赤いエラー
 3. 対象のリクエストをクリックする
 4. Headers / Response で URL、ステータス、返却内容を見る
 
-`/health` の Backend 確認は Next.js サーバーから Laravel へ行くので、Chrome の Network には Laravel への直接リクエストは出ません。ブラウザから見えるのは `http://localhost:3000/health` です。Laravel 単体の確認は `http://localhost:8090/health` を使います。
+`/health` の Backend 確認は Next.js サーバーから Laravel へ行くので、Chrome の Network には Laravel への直接リクエストは出ません。ブラウザから見えるのは `http://localhost:3003/health` です。Laravel 単体の確認は `http://localhost:8090/health` を使います。
 
 ### ブラウザ側で止める
 
