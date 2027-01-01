@@ -1,6 +1,6 @@
 # E Commerce 学習用
 
-Laravel（backend）と Next.js（frontend）を Docker で動かす学習用プロジェクトです。
+Laravel（backend）と Next.js（frontend）を Docker で動かす学習用プロジェクトです。Cursor では Dev Container でも開けます。
 
 ## 構成
 
@@ -9,13 +9,14 @@ Laravel（backend）と Next.js（frontend）を Docker で動かす学習用プ
 | `backend/` | Laravel API |
 | `frontend/` | Next.js App Router |
 | `infra/docker/` | nginx / php / frontend / db の Docker 定義 |
+| `.devcontainer/` | Cursor / VS Code の Dev Container 定義 |
 | `docs/` | 使い方ドキュメント |
 
 ## 必要なもの
 
 - Docker / Docker Compose
 - make
-- mise（Node 24 / pnpm 10）
+- mise（Node 24 / pnpm 10）。Dev Container を使う場合は不要
 
 ## 初回セットアップ
 
@@ -34,6 +35,12 @@ docker compose run --rm php php artisan key:generate
 DB の接続先はコンテナ内の `db:5432` です。
 
 ## 起動方法
+
+### Dev Container
+
+Cursor でリポジトリを開き、**Dev Containers: Reopen in Container** を実行します。詳細は [docs/devcontainer.md](./docs/devcontainer.md) を見てください。
+
+### ホストから起動
 
 プロジェクトルートで実行します。
 
@@ -54,11 +61,12 @@ make dev
 
 | 用途 | URL |
 |---|---|
-| Frontend | http://localhost:3000 |
+| Frontend | http://localhost:3003 |
 | Backend | http://localhost:8090 |
 | Backend health | http://localhost:8090/health |
-| Frontend health | http://localhost:3000/health |
-| PostgreSQL（ホストから） | `127.0.0.1:5433` |
+| Frontend health | http://localhost:3003/health |
+| PostgreSQL（ホストから、`make dev`） | `127.0.0.1:5433` |
+| PostgreSQL（ホストから、Dev Container） | `127.0.0.1:5434` |
 
 ## よく使う操作
 

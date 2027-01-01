@@ -4,6 +4,7 @@
 
 | ファイル | 内容 |
 |---|---|
+| [devcontainer.md](./devcontainer.md) | Dev Container での開き方 |
 | [xdebug.md](./xdebug.md) | Cursor と Docker での Xdebug の使い方 |
 | [frontend-debug.md](./frontend-debug.md) | Chrome でのフロントのデバッグ方法 |
 | [rules/](./rules/) | 開発ルール |

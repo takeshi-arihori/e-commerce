@@ -1,12 +1,13 @@
 # Xdebug の使い方
 
-Laravel（`http://localhost:8090`）を Cursor でデバッグする手順です。Next.js（`http://localhost:3000`）には効きません。
+Laravel（`http://localhost:8090`）を Cursor でデバッグする手順です。Next.js（`http://localhost:3003`）には効きません。
 
 ## 事前準備
 
 - Docker の PHP コンテナが起動していること
 - Cursor に PHP Debug 拡張が入っていること
 - デバッグ設定は [`.vscode/launch.json`](../.vscode/launch.json) を使うこと
+- Dev Container で開いている場合は、追加のホスト設定は不要です。詳細は [devcontainer.md](./devcontainer.md) を見てください
 
 PHP は Docker 内で動くので、**Listen for Xdebug** を使います。**Launch currently open script** は使いません。
 
